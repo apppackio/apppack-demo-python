@@ -1,7 +1,5 @@
 [build]
-system = "buildpack"
-buildpacks = ["heroku/python", "heroku/procfile"]
-builder = "heroku/builder:22"
+system = "dockerfile"
 
 [test]
 command = "python -m unittest tests.py"
