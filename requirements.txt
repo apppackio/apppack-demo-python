@@ -1,2 +1,3 @@
 Flask
 gunicorn
+apppack-canary-package-that-does-not-exist==0.0.1
